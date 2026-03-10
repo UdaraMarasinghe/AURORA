@@ -1,0 +1,107 @@
+@media (max-width: 1536px) {
+    .title-top,
+    .title-bottom {
+        font-size: 64px;
+    }
+
+    .hero-title {
+        font-size: 58px;
+    }
+    
+    .header {
+        padding: 22px 160px;
+    }
+}
+
+@media (max-width: 1366px) {
+    .title-top,
+    .title-bottom {
+        font-size: 54px;
+    }
+
+    .hero-title {
+        font-size: 48px;
+    }
+
+    .hero-description {
+        font-size: 18px;
+    }
+
+    .header {
+        padding: 22px 130px;
+    }
+}
+
+@media (max-width: 1024px) {
+    .header {
+        padding: 18px 48px;
+    }
+
+    .nav-tabs {
+        gap: 20px;
+    }
+
+    .hero-content {
+        max-width: 480px;
+        padding-left: 48px;
+    }
+
+    .hero-title {
+        font-size: 44px;
+    }
+
+    .hero-description {
+        font-size: 17px;
+        line-height: 1.6;
+    }
+
+    .title-top,
+    .title-bottom {
+        font-size: 42px;
+    }
+}
+
+@media (max-width: 560px) {
+    .header {
+        padding: 18px 24px;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    .hero-content {
+        bottom: 7dvh;
+        width: calc(100% - 32px);
+    }
+
+    .hero-title {
+        font-size: 30px;
+    }
+
+    .hero-description {
+        font-size: 14px;
+    }
+
+    .title-top,
+    .title-bottom {
+        font-size: 22px;
+    }
+
+    .line {
+        display: none;
+    }
+
+    .title-top {
+        top: 12dvh;
+    }
+
+    .title-bottom {
+        bottom: 20dvh;
+    }
+
+    .diamond {
+        width: 56px;
+        height: 56px;
+    }
+}
